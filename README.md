@@ -1,12 +1,10 @@
 # Hallo, ich bin Stefanie 
 
-**Freelance Fullstack-Entwicklerin · React Native · Java/Spring Boot**
+Fullstack-Entwicklerin · 
 
 Ich entwickle mobile Apps und die Backends dahinter – von der Idee über die Store-Veröffentlichung bis zum Betrieb.
 Mein Schwerpunkt: Cross-Platform-Apps mit React Native/Expo, REST- und WebSocket-Backends mit Spring Boot,
 Lokalisierung in viele Sprachen und Apps für Kinder mit Datenschutz als Grundprinzip (Privacy by Design, DSGVO, COPPA).
-
-📍 Remote / <!-- Ort ergänzen --> · 💼 Verfügbar für Freelance-Projekte ab <!-- Datum ergänzen -->
 
 ---
 
