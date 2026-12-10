@@ -131,19 +131,6 @@ Die Bildbereitstellung erfolgte ursprünglich über Modal und wurde inzwischen a
 
 ---
 
-###  Full-Stack-Webprojekt
-
-Entwicklung einer Webanwendung mit React und Spring Boot.
-
-- Komponentenbasiertes React-Frontend
-- REST-Schnittstellen mit Spring Boot
-- Containerisierung mit Docker und Docker Compose
-- Build-Management mit Maven
-
-**Tech:** Java · Spring Boot · React · REST · Docker · Maven
-
----
-
 ## KI & Agentic Engineering
 
 Ich nutze Claude Code und KI-Agenten als Werkzeuge in meinem Entwicklungsalltag:
