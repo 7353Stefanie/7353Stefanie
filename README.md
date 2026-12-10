@@ -1,4 +1,4 @@
-# Hallo, ich bin Stefanie 👋
+# Hallo, ich bin Stefanie 
 
 **Freelance Fullstack-Entwicklerin · React Native · Java/Spring Boot**
 
