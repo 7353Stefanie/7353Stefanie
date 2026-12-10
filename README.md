@@ -4,7 +4,7 @@
 
 Java · Spring Boot · Angular · React · React Native · Agentic Engineering
 
-📍 Remote / <!-- Ort ergänzen --> · 💼 Verfügbar für Freelance-Projekte ab <!-- Datum ergänzen -->
+
 
 Ich entwickle Software von der ersten Idee über die Konzeption und Umsetzung bis zur Veröffentlichung und zum Betrieb.
 
@@ -31,7 +31,7 @@ Mein Schwerpunkt liegt auf Web- und Mobile-Anwendungen sowie den dazugehörigen 
 
 ## Projekte
 
-### 🎨 Ausmalbilder und Spiele
+###  Ausmalbilder und Spiele
 
 Eigenständig konzipierte, entwickelte und veröffentlichte App für iOS und Android mit kreativen Ausmalfunktionen, 11 Lernspielen und einem Online-Mehrspielermodus für bis zu 8 Spieler.
 
@@ -74,7 +74,7 @@ Eigenständig konzipierte, entwickelte und veröffentlichte App für iOS und And
 
 ---
 
-### 📊 Server-Monitoring
+###  Server-Monitoring
 
 Internes Werkzeug für den technischen Betrieb: Auslastung des Servers im Blick behalten und bei Engpässen rechtzeitig reagieren. Erfasst werden ausschließlich technische Kennzahlen und Gesamtzahlen – keine personenbezogenen Daten.
 
@@ -90,7 +90,7 @@ Internes Werkzeug für den technischen Betrieb: Auslastung des Servers im Blick 
 
 ---
 
-### 📈 Store-Statistik
+###  Store-Statistik
 
 Lokale Webanwendung zur gemeinsamen Auswertung der Downloadzahlen aus dem Apple App Store und Google Play Store. Grundlage sind ausschließlich die zusammengefassten Berichte, die Apple und Google Entwicklern bereitstellen – kein Tracking, keine Daten einzelner Nutzer.
 
@@ -107,7 +107,7 @@ Lokale Webanwendung zur gemeinsamen Auswertung der Downloadzahlen aus dem Apple 
 
 ---
 
-### 🤖 KI-Bildgenerierung
+###  KI-Bildgenerierung
 
 Entwicklung und Erprobung einer KI-basierten Pipeline zur Generierung von Ausmalbildern.
 
@@ -124,7 +124,7 @@ Die Bildbereitstellung erfolgte ursprünglich über Modal und wurde inzwischen a
 
 ---
 
-### 🌐 Full-Stack-Webprojekt
+###  Full-Stack-Webprojekt
 
 Entwicklung einer Webanwendung mit React und Spring Boot.
 
