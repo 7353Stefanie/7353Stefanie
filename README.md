@@ -1,114 +1,106 @@
-# Hallo, ich bin Stefanie 
+# Hallo, ich bin Stefanie
 
-Full-Stack Softwareentwicklerin | M.Sc. Wirtschaftsinformatik
+**Full-Stack Softwareentwicklerin | M.Sc. Wirtschaftsinformatik**
 
 Java · Spring Boot · Angular · React · React Native · Agentic Engineering
 
-Ich entwickle gerne eigene Softwarelösungen – von der Idee über die Konzeption und Umsetzung bis zur Veröffentlichung und zum Betrieb.
+📍 Remote / <!-- Ort ergänzen --> · 💼 Verfügbar für Freelance-Projekte ab <!-- Datum ergänzen -->
 
-Mein Schwerpunkt liegt auf der Entwicklung von Web- und Mobile-Anwendungen sowie den dazugehörigen Backends. Dabei beschäftige ich mich auch mit Softwarearchitektur, automatisierten Tests, Deployment und dem Einsatz von KI-Agenten in der Softwareentwicklung.
+Ich entwickle Software von der ersten Idee über die Konzeption und Umsetzung bis zur Veröffentlichung und zum Betrieb.
 
-Mir ist es wichtig, Software nicht nur zu entwickeln, sondern auch zu verstehen, wie sie im laufenden Betrieb funktioniert und weiter verbessert werden kann.
+Mein Schwerpunkt liegt auf Web- und Mobile-Anwendungen sowie den dazugehörigen Backends. Dabei beschäftige ich mich auch mit Softwarearchitektur, automatisierten Tests, Deployment und dem Einsatz von KI-Agenten in der Softwareentwicklung.
 
 ---
 
 ## Tech Stack
 
+<!-- Nur aufnehmen, wozu du im Gespräch etwas erzählen kannst (GraphQL, Hibernate, Jenkins, Kibana, Postman prüfen) -->
+
 | Bereich | Technologien |
-|---|---|
-| **Mobile & Frontend** | React Native, Expo, JavaScript, TypeScript, React Navigation, React Native Skia, Angular, HTML, CSS |
-| **Web** | React, Vite, Recharts |
-| **Backend** | Java, Spring Boot, REST, WebSocket, Maven, Node.js, Fastify, PHP |
-| **Testing** | Jest (mit Coverage-Schwellen), Vitest, Maestro (E2E) |
-| **DevOps** | Git, GitHub Actions, EAS Build & Update (OTA), Docker, nginx |
-| **KI / ML** | Python, Modal (Serverless GPU) |
-| **Sonstiges** | i18n/Lokalisierung, RevenueCat (In-App-Käufe), Datenschutz & Privacy Manifest |
+| --- | --- |
+| **Programmiersprachen** | Java, TypeScript, JavaScript, Python, SQL, PHP |
+| **Frontend & Mobile** | Angular, React, React Native, Expo, React Native Skia, React Navigation, Vite, HTML, CSS |
+| **Backend & APIs** | Spring Boot, Spring Data JPA, Hibernate, REST, WebSocket, GraphQL, Node.js, Fastify, Maven |
+| **Testing** | JUnit, Jest, Vitest, Maestro, Postman |
+| **DevOps & Infrastruktur** | Git, GitHub Actions, Jenkins, Docker, Docker Compose, Linux, nginx, EAS Build & Update |
+| **Monitoring & Tools** | Kibana, Jira |
+| **KI & Agentic Engineering** | Claude Code, Stable Diffusion, LoRA, Modal |
+| **Weitere Kompetenzen** | Internationalisierung, RevenueCat, Privacy by Design, iOS Privacy Manifest |
 
 ---
 
 ## Projekte
 
-### 🎨 Coloring Pictures – Ausmalbilder & Kinderspiele
+### 🎨 Ausmalbilder und Spiele
 
-**Kinder-App für iOS & Android** – Ausmalen, Lernspiele und gemeinsames Spielen mit Freunden.
+Eigenständig konzipierte, entwickelte und veröffentlichte App für iOS und Android mit kreativen Ausmalfunktionen, 11 Lernspielen und einem Online-Mehrspielermodus für bis zu 8 Spieler.
 
 <a href="https://apps.apple.com/app/id6756795786"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/de-de" alt="Laden im App Store" height="45"></a>
 <a href="https://play.google.com/store/apps/details?id=com.coloringpictures.ausmalbilder"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" alt="Jetzt bei Google Play" height="66"></a>
 
-<!-- Screenshots: Bilder in ein Repo hochladen und hier einbinden, z. B.
-<p>
-  <img src="screenshots/start.png" width="200">
-  <img src="screenshots/ausmalen.png" width="200">
-  <img src="screenshots/spiele.png" width="200">
-</p>
--->
+#### Frontend & Funktionen
 
-**Highlights:**
+- Ausmalen auf Pixelebene mit React Native Skia und eigenem Scanline-Flood-Fill-Algorithmus
+- Pinsel, Undo/Redo, Speichern und Drucken
+- 11 Lernspiele mit eigenständigen, UI-unabhängigen Spiel-Engines
+- Online-Multiplayer für bis zu 8 Spieler
+- Freunde-Funktion ohne Benutzerkonten
+- Unterstützung von 44 Sprachen
+- Automatisierte Optimierung sprachabhängiger Schriftdateien
+- Bild-Paging und Offline-Caching
+- In-App-Käufe und Abonnements über RevenueCat
 
-- **Ausmalen auf Pixelebene:** Skia-Canvas mit eigenem Flood-Fill-Algorithmus (Scanline), Pinselstrichen, Undo/Redo, Speichern und Drucken
-- **11 Lernspiele** (u. a. Puzzle, Paare finden, Schatten zuordnen, Tier-Blöcke) – jede Spiellogik als eigene, testbare Engine ohne UI-Abhängigkeit
-- **44 Sprachen**, inklusive Japanisch, Koreanisch, Chinesisch, Thai, Hindi und kyrillischer Sprachen – mit eigener Pipeline, die Schriften automatisch auf die benötigten Zeichen verkleinert
-- **Datenschutz für Kinder-Apps:** keine Werbung, keine Tracking- oder Analyse-SDKs, keine Nutzerkonten; Parental Gates,
-  Datensparsamkeit, iOS Privacy Manifest; der Kauf-Dienst (RevenueCat) wird erst gestartet, wenn Eltern einen Kauf ansehen oder auslösen
-- **In-App-Käufe und Abos** über RevenueCat
-- **Bild-Paging mit Offline-Cache:** Vorab mitgelieferte Bilder plus Nachladen vom Server, robust gegen Netz- und Serverfehler
-- **Qualität:** über 240 Jest-Testdateien mit Coverage-Schwellen, E2E-Tests mit Maestro
-- **CI/CD:** GitHub Actions, EAS Build und Over-the-Air-Updates
-- **Mehrspieler „Mit Freunden spielen“:** Echtzeit-Spiele für bis zu 8 Kinder über WebSocket, mit automatischem Wiederverbinden und serverseitiger Prüfung der Ergebnisse
-- **Freunde-Funktion ohne Konten und Namen:** Freundschaften aus privaten Gruppen, Online-Status (nur unter gegenseitigen
-  Freunden) und Einladungen zum gemeinsamen Spielen; die Freundesliste liegt nur auf dem Gerät, Kinder erscheinen mit zufälligen Fantasienamen,
-  standardmäßig aus und nur von Eltern einschaltbar (Privacy by Default)
+#### Backend & Infrastruktur
 
-**Tech:** React Native · Expo · React Native Skia · React Navigation · i18next · RevenueCat · Jest · Maestro
+- Spring-Boot-Backend mit REST-API
+- WebSocket-Kommunikation für Echtzeit-Multiplayer
+- Verwaltung von Spielräumen, Ranglisten und Einladungen
+- Serverseitige Validierung von Spielergebnissen
+- Automatisches Wiederverbinden bei Verbindungsabbrüchen
+- Hosting und Bereitstellung der Bildinhalte auf einem eigenen Linux-Server
+- Betrieb hinter nginx
+- Automatisiertes Deployment mit GitHub Actions
 
----
+#### Qualität & Datenschutz
 
-### ⚙️ Backend für Coloring Pictures
+- Über 240 Jest-Testdateien mit definierten Coverage-Schwellen
+- Automatisierte E2E-Tests mit Maestro
+- EAS Build und Over-the-Air-Updates
+- Keine Werbung, keine Tracking-SDKs und keine Benutzerkonten
+- Parental Gates und Privacy by Design
+- Datensparsame Umsetzung der Multiplayer- und Freunde-Funktionen
 
-**Spring-Boot-Backend für Bilder, Mehrspieler und Freunde-Funktion**
-
-- **REST-API** für Bilder und Kategorien
-- **WebSocket-Server** für Echtzeit-Mehrspieler: Spielräume, Ranglisten, Wiederverbinden
-- **Freunde-Server:** Anwesenheit und Einladungen nur im Arbeitsspeicher, offene Freundschaftsanfragen höchstens 30 Tage gespeichert
-- **Datenschutz von Anfang an:** keine Konten, keine Namen; die Anwendung protokolliert keine IP-Adressen, Spielcodes oder Tokens
-- Betrieb hinter **nginx**, Build mit **Maven**
-
-**Tech:** Java · Spring Boot · WebSocket · Maven · nginx · Docker
+**Tech:** React Native · JavaScript · Expo · React Native Skia · Java · Spring Boot · REST · WebSocket · nginx · GitHub Actions · RevenueCat · Jest · Maestro
 
 ---
 
-### 📊 Server-Monitoring – App & Backend-Modul
+### 📊 Server-Monitoring
 
-**Internes Werkzeug für den technischen Betrieb: Server-Auslastung im Blick, Alarm bei Engpässen**
+Internes Werkzeug für den technischen Betrieb: Auslastung des Servers im Blick behalten und bei Engpässen rechtzeitig reagieren. Erfasst werden ausschließlich technische Kennzahlen und Gesamtzahlen – keine personenbezogenen Daten.
 
-Ausgewertet werden ausschließlich technische Kennzahlen und Gesamtzahlen (z. B. „24 offene Räume“) –
-keine personenbezogenen Daten, keine Auswertung einzelner Nutzer.
-
-- **Spring-Boot-Modul**, sauber vom Fachcode getrennt: erfasst alle 15 Sekunden CPU, RAM, Festplatte und Uptime (aus `/proc`)
-  sowie die Anzahl offener Spielräume und gleichzeitiger Verbindungen
-- **Alarme auf dem Server:** Warn- und Kritisch-Schwellen mit Mindestdauer, Push-Benachrichtigungen an das Gerät der Entwicklerin
-  über den Expo Push Service (APNs/FCM) – auch bei geschlossener App
-- **Gesicherte REST-API** mit Bearer-Schlüssel (nur der Hash liegt auf dem Server), Rate Limiting und versioniertem Schema
-- **Expo-App** (nicht öffentlich) mit Dashboard, Update-Ampel und Verlauf der Serverauslastung (Tag, Woche, Monat, Jahr)
-  für die Kapazitätsplanung; Polling nur im Vordergrund mit Backoff, Zugangsdaten im iOS-Schlüsselbund
-- **Datenschutz:** keine Raumcodes, Tokens, Geräte- oder Spieler-IDs, IP-Adressen oder Namen in Antworten oder Logs
+- Spring-Boot-Modul zur Erfassung von CPU, RAM, Festplattenauslastung und Uptime
+- Anzahl offener Spielräume und gleichzeitiger Verbindungen zur Kapazitätsplanung
+- Konfigurierbare Warn- und Kritisch-Schwellen
+- Automatische Push-Benachrichtigungen bei Engpässen
+- Gesicherte REST-API mit Rate Limiting
+- Interne Mobile-App mit Dashboard und Verlauf der Serverauslastung
+- Sichere lokale Speicherung der Zugangsdaten
 
 **Tech:** Java · Spring Boot · React Native · Expo · TypeScript · Expo Notifications · SecureStore · Jest · nginx
 
 ---
 
-### 📈 Store-Statistik – Downloadzahlen der eigenen App
+### 📈 Store-Statistik
 
-**Lokales Werkzeug, das die Download-Statistiken von App Store und Google Play zusammenführt**
+Lokale Webanwendung zur gemeinsamen Auswertung der Downloadzahlen aus dem Apple App Store und Google Play Store. Grundlage sind ausschließlich die zusammengefassten Berichte, die Apple und Google Entwicklern bereitstellen – kein Tracking, keine Daten einzelner Nutzer.
 
-Grundlage sind nur die zusammengefassten Berichte, die Apple und Google jedem Entwickler bereitstellen
-(z. B. „Downloads pro Tag“). Die App selbst erhebt dafür nichts – kein Tracking, keine Daten einzelner Nutzer.
-
-- Anbindung der **App Store Connect API** (JWT-Authentifizierung, Analytics Reports) und der **Google Play**-Berichte
-  über Google Cloud Storage
-- Speicherung nur lokal auf dem eigenen Rechner, Vergleich beider Stores, Diagramme und **CSV-Export**
-- Automatischer Abruf alle 24 Stunden – Apple hält Berichte nur 35 Tage vor, so geht nichts verloren
-- **TypeScript-Monorepo** mit gemeinsamem, per Zod validiertem Datenmodell für Server und Oberfläche
+- Anbindung der App Store Connect API mit JWT-Authentifizierung
+- Anbindung der Google-Play-Berichte über Google Cloud Storage
+- Automatisierter täglicher Datenabruf
+- Vergleich und Visualisierung der Downloadzahlen
+- Lokale Datenspeicherung und CSV-Export
+- TypeScript-Monorepo mit gemeinsamem Datenmodell
+- Datenvalidierung mit Zod
 - Demo-Modus mit synthetischen Daten
 
 **Tech:** TypeScript · Node.js · Fastify · React · Vite · Recharts · Zod · Vitest
@@ -117,51 +109,59 @@ Grundlage sind nur die zusammengefassten Berichte, die Apple und Google jedem En
 
 ### 🤖 KI-Bildgenerierung
 
-**Pipeline, die neue Ausmalbilder erzeugt**
+Entwicklung und Erprobung einer KI-basierten Pipeline zur Generierung von Ausmalbildern.
 
-- Serverless-GPU-Infrastruktur auf **Modal** (ca. 9 Sekunden pro Bild)
-- Funktionen wie `get_image` und `random_image_url`
-- Automatisierte Batch-Generierung neuer Motive
-- Aufbereitung der Bilder als saubere Ausmalvorlagen für die App
+- GPU-basierte Bildgenerierung mit Stable Diffusion
+- Einsatz angepasster LoRA-Modelle
+- Python-basierte Bildverarbeitung
+- Containerisierte Generierungsumgebung mit Docker
+- Automatisierte Batch-Generierung
+- Nutzung serverloser GPU-Infrastruktur über Modal
 
-**Tech:** Python · Modal · Serverless GPU
+Die Bildbereitstellung erfolgte ursprünglich über Modal und wurde inzwischen auf einen eigenen Server umgestellt.
+
+**Tech:** Python · Stable Diffusion · LoRA · Docker · Modal
 
 ---
 
-### 🌐 Webprojekt
+### 🌐 Full-Stack-Webprojekt
 
-<!-- Titel und Frontend (React oder Angular?) prüfen und angleichen -->
-**Fullstack-Webprojekt mit React und Spring Boot**
+Entwicklung einer Webanwendung mit React und Spring Boot.
 
-- RESTful API mit **Spring Boot**
-- Containerisierung mit **Docker** und **Docker Compose**
+- Komponentenbasiertes React-Frontend
+- REST-Schnittstellen mit Spring Boot
+- Containerisierung mit Docker und Docker Compose
 - Build-Management mit Maven
 
-**Tech:** Java · Spring Boot · React · Docker · Maven
+**Tech:** Java · Spring Boot · React · REST · Docker · Maven
+
+---
+
+## KI & Agentic Engineering
+
+Ich nutze Claude Code und KI-Agenten als Werkzeuge in meinem Entwicklungsalltag:
+
+- Konzeption und technische Spezifikation
+- Implementierung und Refactoring
+- Erstellung und Erweiterung automatisierter Tests
+- Fehleranalyse und Code-Reviews
+- Technische Dokumentation
+
+Die Architekturentscheidungen sowie die Prüfung der Ergebnisse bleiben dabei in meiner Verantwortung.
 
 ---
 
 ## Code-Einblick
 
-Meine Repositories sind privat. Für Einblick in den Quellcode im Rahmen eines Bewerbungsprozesses
-schalte ich Ihnen gern zeitnah einen Lesezugang frei.
-
-📧 [E-Mail](mailto:coloringpicturesforkids@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/stefanie-b-90113a217/)
+Meine Repositories sind privat. Im Rahmen eines Bewerbungsprozesses schalte ich Ihnen gern zeitnah einen Lesezugang zu ausgewählten Projekten frei.
 
 ---
 
-<details>
-<summary>🇬🇧 English summary</summary>
+## Kontakt
 
-Freelance full-stack developer (React Native/Expo, Java/Spring Boot). I built and published **Coloring Pictures**,
-a kids' app for iOS and Android: pixel-level coloring with React Native Skia, 11 learning games, 44 languages,
-in-app purchases via RevenueCat, privacy by design for children (no ads, no tracking or analytics SDKs, no accounts; GDPR, COPPA) and over 240 Jest test files.
-It includes a real-time multiplayer mode with a Spring Boot WebSocket backend and a privacy-first friends feature
-(no accounts, no names, off by default).
-I also built two internal tools: a server monitoring app (Expo + Spring Boot module, push alerts; technical metrics
-and aggregate counts only, no personal data) and a local web app (TypeScript, Fastify, React) that combines the
-aggregated download reports Apple and Google provide to developers.
-My repositories are private – contact me for read access.
+<!-- Tipp: eine eigene, berufliche E-Mail-Adresse statt der Support-Adresse der App -->
 
-</details>
+📧 [E-Mail](mailto:coloringpicturesforkids@gmail.com)
+
+💼 [LinkedIn](https://linkedin.com/in/stefanie-b-90113a217/)
 
