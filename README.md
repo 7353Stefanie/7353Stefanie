@@ -107,7 +107,7 @@ Lokale Webanwendung zur gemeinsamen Auswertung der Downloadzahlen aus dem Apple 
 
 ---
 
-###  KI-Bildgenerierung
+###  KI-Bildgenerierung (früheres Teilprojekt)
 
 Entwicklung und Erprobung einer KI-basierten Pipeline zur Generierung von Ausmalbildern.
 
