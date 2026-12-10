@@ -35,8 +35,15 @@ Mein Schwerpunkt liegt auf Web- und Mobile-Anwendungen sowie den dazugehörigen 
 
 Eigenständig konzipierte, entwickelte und veröffentlichte App für iOS und Android mit kreativen Ausmalfunktionen, 11 Lernspielen und einem Online-Mehrspielermodus für bis zu 8 Spieler.
 
-<a href="https://apps.apple.com/app/id6756795786"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/de-de" alt="Laden im App Store" height="45"></a>
-<a href="https://play.google.com/store/apps/details?id=com.coloringpictures.ausmalbilder"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" alt="Jetzt bei Google Play" height="66"></a>
+<p>
+  <a href="https://apps.apple.com/app/id6756795786">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" height="50">
+  </a>
+  &nbsp;
+  <a href="https://play.google.com/store/apps/details?id=com.coloringpictures.ausmalbilder">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" height="50">
+  </a>
+</p>
 
 #### Frontend & Funktionen
 
