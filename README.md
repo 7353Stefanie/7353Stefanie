@@ -1,10 +1,14 @@
 # Hallo, ich bin Stefanie 
 
-Fullstack-Entwicklerin · 
+Full-Stack Softwareentwicklerin | M.Sc. Wirtschaftsinformatik
 
-Ich entwickle mobile Apps und die Backends dahinter – von der Idee über die Store-Veröffentlichung bis zum Betrieb.
-Mein Schwerpunkt: Cross-Platform-Apps mit React Native/Expo, REST- und WebSocket-Backends mit Spring Boot,
-Lokalisierung in viele Sprachen und Apps für Kinder mit Datenschutz als Grundprinzip (Privacy by Design, DSGVO, COPPA).
+Java · Spring Boot · Angular · React · React Native · Agentic Engineering
+
+Ich entwickle gerne eigene Softwarelösungen – von der Idee über die Konzeption und Umsetzung bis zur Veröffentlichung und zum Betrieb.
+
+Mein Schwerpunkt liegt auf der Entwicklung von Web- und Mobile-Anwendungen sowie den dazugehörigen Backends. Dabei beschäftige ich mich auch mit Softwarearchitektur, automatisierten Tests, Deployment und dem Einsatz von KI-Agenten in der Softwareentwicklung.
+
+Mir ist es wichtig, Software nicht nur zu entwickeln, sondern auch zu verstehen, wie sie im laufenden Betrieb funktioniert und weiter verbessert werden kann.
 
 ---
 
